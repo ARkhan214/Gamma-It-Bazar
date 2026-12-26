@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black_70">#B3000000</color>
+    <color name="primary_color">#EB2627</color>
+    <color name="primary_color_40">#67FF0000</color>
+    <color name="transparent_color">#00FFFFFF</color>
+    <color name="green_color">#025005</color>
+    <color name="esh_color">#E7E7E7</color>
+    <color name="stroke_color">#999E98</color>
+    <color name="color1">#FF4F4F</color>
+    <color name="color2">#1C61E7</color>
+    <color name="color3">#1908A5</color>
+    <color name="color4">#E83E08</color>
+    <color name="yellow">#FF9800</color>
+    <color name="refresh_background">#FFFFFF</color>
+    <color name="card_color">#1B1B1B</color>
+    <color name="product_color">#1F1F1F</color>
+    <color name="whatsapp">#4caf50</color>
+    <color name="blue">#03A9F4</color>
+    <color name="splash">#FDFDFD</color>
+    <color name="shimmer_background">#E0E0E0</color>
+    <color name="shimmer_highlight">#F5F5F5</color>
+    <color name="toast_color">#294736</color>
+    <color name="toast_fill_color">#DAF8E6</color>
+    <color name="selected_item">#E3F2FD</color>
+    <color name="default_item">#F9F9F9</color>
+    <color name="app_icon_background">#FFFFFF</color>
+    <color name="app_icon1_background">#FFFFFF</color>
+</resources>
