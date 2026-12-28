@@ -20,7 +20,7 @@ import gammaitbazar.sharedui.generated.resources.Res
 import gammaitbazar.sharedui.generated.resources.compose_multiplatform
 
 @Composable
-@Preview
+@Preview(showBackground = true,showSystemUi = true)
 fun App() {
     MaterialTheme {
         var showContent by remember { mutableStateOf(false) }

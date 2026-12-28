@@ -16,6 +16,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.gammasoft.itbazar.R
@@ -199,4 +200,24 @@ fun OfflineScreen(
             }
         }
     }
+}
+
+@Preview(showBackground = true, showSystemUi = true,name = "Normal State")
+@Composable
+fun OfflineScreenPreview(){
+    OfflineScreen(
+        isLoadingOverlayVisible = false,
+        onRetryClicked = {},
+        onOpenSettingsClicked = {}
+    )
+}
+
+@Preview(showBackground = true,showSystemUi = true,name = "Loading Overlay")
+@Composable
+fun OfflineScreenLoadingPreview(){
+    OfflineScreen(
+        isLoadingOverlayVisible = true,
+        onRetryClicked = {},
+        onOpenSettingsClicked = {}
+    )
 }
