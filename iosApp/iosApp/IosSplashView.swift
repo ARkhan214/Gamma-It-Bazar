@@ -9,17 +9,10 @@ struct IosSplashView: View {
             Color.white
                 .edgesIgnoringSafeArea(.all)
 
-            VStack(spacing: 16) {
-                Image(systemName: "bag.circle.fill")
-                    .resizable()
-                    .aspectRatio(contentMode: .fit)
-                    .frame(width: 160, height: 160)
-                    .foregroundColor(Color(red: 0.92, green: 0.15, blue: 0.15))
-
-                Text("Gamma IT Bazar")
-                    .font(.system(size: 24, weight: .bold))
-                    .foregroundColor(Color(red: 0.92, green: 0.15, blue: 0.15))
-            }
+            Image("gamma_it_bazar_logo")
+                .resizable()
+                .aspectRatio(contentMode: .fit)
+                .frame(width: 160, height: 160)
         }
     }
 }

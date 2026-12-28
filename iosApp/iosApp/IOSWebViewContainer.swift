@@ -29,3 +29,9 @@ struct IOSWebViewContainer: UIViewRepresentable {
         // Keeps current state intact
     }
 }
+
+struct IOSWebViewContainer_Previews: PreviewProvider {
+    static var previews: some View {
+        IOSWebViewContainer(urlString: "https://gammaitbazar.com/")
+    }
+}

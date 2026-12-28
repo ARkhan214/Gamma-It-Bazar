@@ -116,3 +116,23 @@ struct IosOfflineView: View {
         }
     }
 }
+
+struct IosOfflineView_Previews: PreviewProvider {
+    static var previews: some View {
+        Group {
+            IosOfflineView(
+                isLoadingOverlayVisible: false,
+                onRetryClicked: {},
+                onOpenSettingsClicked: {}
+            )
+            .previewDisplayName("Offline State")
+
+            IosOfflineView(
+                isLoadingOverlayVisible: true,
+                onRetryClicked: {},
+                onOpenSettingsClicked: {}
+            )
+            .previewDisplayName("Retrying Loading State")
+        }
+    }
+}
